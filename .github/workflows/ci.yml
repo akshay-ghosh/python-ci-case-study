@@ -28,5 +28,5 @@ jobs:
         # :1h to tell ttl.sh to host the image for 1 hour before deleting (default is 24 h)
 
       - name: Publish Docker image to ttl.sh
-        run: docker push ttl.sh/candiapl-ci-{{ github.run_id }}:1h
+        run: docker push ttl.sh/candiapl-ci-${{ github.run_id }}:1h
         # ^ push newly built image to the temporary docker registry
