@@ -9,7 +9,7 @@ jobs:
     runs-on: ubuntu-latest # or change this to the specific ubuntu version that the CANFAR infrastructure is using
     steps:
       - name: Check out repository
-      uses: actions/checkout@v4 # there is checkout@v6 but keeping same version from original repo
+        uses: actions/checkout@v4 # there is checkout@v6 but keeping same version from original repo
 
       - name: Set up Python
         uses: actions/setup-python@v5 # setup-python also has @v6 but keeping same version from original repo
