@@ -23,7 +23,7 @@ jobs:
         run: python -m pytest --cov=src --cov-fail-under=85 tests/
 
       - name: Build Docker image
-        run: docker build -t ttl.sh/candiapl-ci-${{ github.run_id }}:1h.
+        run: docker build -t ttl.sh/candiapl-ci-${{ github.run_id }}:1h .
         # ^ builds dockerfile and tags with unique ID for specific CI run
         # :1h to tell ttl.sh to host the image for 1 hour before deleting (default is 24 h)
 
